@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://qd4o3sa3bjm0"]
+
+[ext_resource type="Script" uid="uid://by0hk8goa4v60" path="res://PlayerToken.cs" id="1_o82rg"]
+
+[node name="PlayerToken" type="Node2D" unique_id=981501927]
+script = ExtResource("1_o82rg")
